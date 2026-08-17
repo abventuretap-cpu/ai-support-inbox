@@ -1,0 +1,13 @@
+Q: What are your business hours?
+A: We're available Monday to Friday, 9 AM to 6 PM (UTC+2). Messages outside these hours are answered the next business day.
+
+Q: How do I request a refund?
+A: Refunds can be requested within 14 days of purchase. Reply with your order number and we'll process it within 2 business days.
+
+Q: Do you offer international shipping?
+A: Yes, we ship worldwide. Delivery times vary by region, typically 5-14 business days.
+
+---
+Edit this file to match your actual business — add real FAQs, policies,
+and product details. The AI agent reads this file on every draft it
+generates, so changes take effect immediately, no code changes needed.
